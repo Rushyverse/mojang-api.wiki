@@ -1,0 +1,51 @@
+You can find the artifact on [Jitpack](https://jitpack.io/#Rushyverse/mojang-api).
+Use the version you prefer by following the tutorial on jitpack and replacing `{version}` below.
+
+The newest version can be found [here ![](https://jitpack.io/v/Rushyverse/mojang-api.svg)](https://jitpack.io/#Rushyverse/mojang-api)
+
+# Gradle (groovy)
+
+```groovy
+repositories {
+    maven {
+        url "https://jitpack.io"
+    }
+}
+
+dependencies {
+    api("com.github.Rushyverse:mojang-api:{version}")
+}
+```
+
+# Gradle (kotlin)
+
+```kotlin
+repositories {
+    maven("https://jitpack.io")
+}
+
+dependencies {
+    api("com.github.Rushyverse:mojang-api:{version}")
+}
+```
+
+# Maven
+
+```xml
+<project>
+    <repositories>
+        <repository>
+            <id>jitpack</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.github.Rushyverse</groupId>
+            <artifactId>mojang-api</artifactId>
+            <version>{version}</version>
+        </dependency>
+    </dependencies>
+</project>
+```
