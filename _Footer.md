@@ -1,0 +1,1 @@
+[![](https://jitpack.io/v/Rushyverse/mojang-api.svg)](https://jitpack.io/#Rushyverse/mojang-api)
