@@ -1,4 +1,4 @@
-The [Mojang API Implementation](src/main/kotlin/com/github/rushyverse/mojang/api/MojangAPI.kt) allows you to easily interact
+The [Mojang API Implementation](https://github.com/Rushyverse/mojang-api/blob/main/src/main/kotlin/com/github/rushyverse/mojang/api/MojangAPI.kt) allows you to easily interact
 with API. You just need to define a [Http client](https://ktor.io/docs/create-client.html) from [Ktor](https://ktor.io/).
 
 ```kotlin
